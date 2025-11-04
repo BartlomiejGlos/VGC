@@ -1,0 +1,38 @@
+{
+  "profiles": {
+    "VeryGenricSite": {
+      "commandName": "Project",
+      "commandLineArgs": "dotnet watch\r\n;",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:7078;http://localhost:5078",
+      "dotnetRunMessages": true,
+      "nativeDebugging": false
+    },
+    "IISExpress": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  },
+  "IIsSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:17971",
+      "sslPort": 44326
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:58153/",
+      "sslPort": 44387
+    }
+  }
+}

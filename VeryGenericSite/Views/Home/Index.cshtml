@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<partial name="~/PartialViews/BackGroundOverlayVideoPartial.cshtml" for="@ViewData["videoModel"]"/>
+
+
+@section wideComponentsScripts{
+    <script src="~/js/WideInfoPane.js" asp-append-version="true"></script>
+    <script src="~/js/WideVideoPlayerScript.js" asp-append-version="true"></script>
+}
